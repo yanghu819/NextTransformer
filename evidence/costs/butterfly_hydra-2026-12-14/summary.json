@@ -1,0 +1,19 @@
+{
+  "created_at": "2026-12-13T15:22:58.834687+00:00",
+  "source_hash": "526665f29884790a864af16385b25ede583334737f923c96a66a270a12920eff",
+  "formula_version": "reference-aten-math-v2",
+  "torch": "2.9.1+cu128",
+  "rows": [
+    {
+      "method": "butterfly_hydra",
+      "status": "theoretical_preflight_passed",
+      "parameters": 1726324638,
+      "ffn": 4736,
+      "physical_layers": 26,
+      "core_layers": 9,
+      "flops_per_token": 4692034064.395403,
+      "relative_error": 0.0042024967864164875,
+      "elapsed_seconds": 1134.355243249971
+    }
+  ]
+}
